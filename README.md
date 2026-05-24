@@ -209,3 +209,6 @@ Expected:
 ### Advice
 
 Make sure to use your own home directory path when defining the `WorkingDirectory` and `ExecStart`. Forgetting this is a common mistake and leads to failed service starts. It's also a good practice to run your FastAPI application manually with `uvicorn main:app` before turning it into a service — this ensures it runs as expected. Finally, for professional deployment, consider using a reverse proxy like Nginx in front of FastAPI, and possibly run it under `gunicorn` with multiple workers for scalability. This setup is ideal for personal or development use, and builds essential skills for real-world deployments.
+
+## Changes by Julian Bickel
+Small update for pp5 branching exercise.
